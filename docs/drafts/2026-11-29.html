@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silver Information · 2026-11-29 초안</title>
+<style>
+  @font-face { font-family: "Noto Serif KR"; font-weight: 500; src: url("../assets/fonts/NotoSerifKR-Medium.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Noto Serif KR"; font-weight: 700; src: url("../assets/fonts/NotoSerifKR-Bold.woff2") format("woff2"); font-display: swap; }
+  :root { --bg:#0a0a0a; --ink:#f2f2f0; --muted:#8a8a85; --line:#232323; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo",sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+  .topbar a { color:var(--muted); font-size:13px; text-decoration:none; }
+  h1.page-title { font-family:Helvetica, Arial, sans-serif; font-size:24px; margin:0 0 4px; font-weight:700; }
+  .date { color:var(--muted); font-size:12px; margin-bottom:20px; }
+  #copy-btn {
+    display:inline-block; background:var(--ink); color:#0a0a0a; border:none;
+    padding:10px 18px; font-size:14px; cursor:pointer; margin-bottom:28px; font-weight:600;
+  }
+  #copy-btn:active { transform: scale(0.98); }
+  #copy-status { font-size:12px; color:var(--muted); margin-left:10px; }
+
+  .featured { display:block; text-decoration:none; color:inherit; padding-bottom:32px; border-bottom:1px solid var(--line); margin-bottom:8px; }
+  .featured-thumb { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:#161616; margin-bottom:22px; }
+  .featured-tag { font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#b8b8b8; margin-bottom:10px; }
+  .featured-title { font-family:"Noto Serif KR", serif; font-weight:700; font-size:24px; line-height:1.35; margin:0 0 12px; color:var(--ink); }
+  .featured-summary { font-size:14px; color:#b0b0ab; line-height:1.7; margin:0 0 14px; }
+
+  .item { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:24px 0; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
+  #draft-content .item:last-child { border-bottom:none; }
+  .item-text { flex:1; min-width:0; }
+  .item-title { font-family:"Noto Serif KR", serif; font-weight:500; font-size:17px; margin:0 0 8px; color:var(--ink); }
+  .item-summary { font-size:13px; color:#a8a8a3; line-height:1.5; margin:0 0 10px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .item-meta { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .item-thumb { width:96px; height:96px; flex-shrink:0; object-fit:cover; background:#161616; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="../index.html">← 매거진으로</a>
+    <a href="index.html">전체 초안 목록</a>
+  </div>
+  <h1 class="page-title">오늘의 매거진 초안</h1>
+  <div class="date">2026-11-29</div>
+  <button id="copy-btn" onclick="copyDraft()">📋 복사하기 (티스토리에 붙여넣기)</button>
+  <span id="copy-status"></span>
+  <div id="draft-content">
+
+<a class="featured" href="https://hypebeast.kr/2026/11/424-fall-winter-2026-artigianale-leather-collection" target="_blank" rel="noopener">
+  <img class="featured-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F11%2F424-fall-winter-2026-artigianale-leather-collection-00.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+  <div class="featured-text">
+    <div class="featured-tag">Today's Pick</div>
+    <h2 class="featured-title">424, 가죽으로 선보이는 이례적인 행보</h2>
+    <p class="featured-summary">가죽으로 만들었다고는 믿기 힘들 정도로 섬세하게 가공된 424의 새로운 컬렉션을 보니 감탄이 절로 나온다. 클래식한 데님 트러커나 파이브 포켓 진을 과감하게 레더 소재로 풀어낸 기예르모 안드라데의 시선이 흥미롭다. 장인 정신을 뜻하는 이름처럼 디테일 하나하나 깊이 파고들 만한 가치가 충분해 보인다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 28 Nov 2026</div>
+  </div>
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/11/apple-tv-ted-lasso-fifth-season-jason-sudeikis-return-announcement" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">애플 TV, 기록적인 흥행 성공에 힘입어 '테드 래소' 시즌 5 제작 공식 확정</h2>
+    <p class="item-summary">애플 TV의 히트 코미디 시리즈 테드 라소가 마침내 시즌 5 제작을 확정 지었다는 반가운 소식이다. 엄청난 시청 기록을 쓰며 성공적으로 복귀했던 만큼 이번 새로운 시즌 역시 기대감을 높인다. 제이슨 수데이키스가 그라운드로 다시 돌아와 어떤 유쾌한 웃음을 안겨줄지 벌써부터 기다려진다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F11%2Fapple-tv-ted-lasso-fifth-season-jason-sudeikis-return-announcement-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/11/steven-spielberg-paul-thomas-anderson-focus-features-western-the-heart-in-winter-cillian-murphy-jessie-buckley-mark-rylance-release-announcement" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">스티븐 스필버그와 폴 토마스 앤더슨, 포커스 피처스 서부극 '더 하트 인 윈터'로 의기투합</h2>
+    <p class="item-summary">스티븐 스필버그와 폴 토마스 앤더슨이 손을 잡았다는 사실만으로도 영화 팬들의 심장을 뛰게 만든다. 여기에 킬리언 머피와 제시 버클리까지 가세해 거친 서부극을 그려낸다니 정말 기대되는 조합이다. 험난한 도주극 속에서 펼쳐질 이들의 묵직한 호흡이 아주 기다려진다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F11%2Fsteven-spielberg-paul-thomas-anderson-focus-features-western-the-heart-in-winter-cillian-murphy-jessie-buckley-mark-rylance-release-announcement-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/11/nike-undercover-gyakusou-collab-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">준 타카하시의 언더커버와 나이키, 미니멀한 갸쿠소우 캡슐 컬렉션으로 돌아오다</h2>
+    <p class="item-summary">언더커버와 나이키가 5년의 공백을 깨고 선보이는 갸쿠소우 컬렉션은 언제나 환영할 만하다. 화려한 색감을 덜어내고 톤 다운된 얼씨 그린과 화이트 톤으로 차분하게 정돈한 점이 마음에 든다. 러닝을 향한 준 타카하시의 깊은 철학이 고스란히 담겨 있어 자세히 들여다보게 된다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F11%2Fnike-undercover-gyakusou-collab-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/11/denim-tears-timberland-6-inch-boot-field-boot-tb0a5rnwa5k-tb0a5pkm06i-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">데님 티어스, 코튼 리스와 데님으로 팀버랜드 6인치 부츠와 필드 부츠 재해석</h2>
+    <p class="item-summary">데님 티어스와 팀버랜드가 다시 만나 겨울철 필수 부츠에 시그니처 감성을 불어넣었다. 코튼 리스 프린트를 엠보싱 처리한 누벅 소재와 데님의 조합이 눈길을 사로잡는다. 클래식한 실루엣의 실용성은 그대로 챙기면서도 독보적인 무드를 완성해 낸 점이 멋지다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F11%2Fdenim-tears-x-timberland-6-inch-boot-field-boot-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/11/the-weeknd-starboy-decade-collection-announcement-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">발매 10주년 맞은 'Starboy', 수집가를 위한 더 위켄드의 데케이드 컬렉션 출시</h2>
+    <p class="item-summary">더 위켄드의 명반 스타보이가 벌써 발매 10주년을 맞이했다니 시간 참 빠르다는 생각이 든다. 수집가들의 소장 욕구를 자극하는 넘버링 싱글 바이닐과 피처스 디스크 구성이 꽤나 알차다. 미공개 뮤직비디오까지 함께 공개된다고 하니 팬들에게는 더없이 소중한 선물이 될 것이다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F11%2FThe-Weeknd-Starboy-Decade-Collection-Announcement-Release-Info.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://www.highsnobiety.com/p/adidas-handball-slip-on-freizeit/" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">adidas Made a Beautiful Intrecciato Slip-on on Its Own</h2>
+    <p class="item-summary">아디다스가 보테가 베네타를 연상시키는 고급스러운 위븐 가죽 디테일의 핸드볼 슬립온을 선보였다. 스포티한 실루엣에 럭셔리한 터치감을 더해 무심하게 신기 좋은 매력적인 스니커즈다. 이런 완성도 높은 독창적인 모델이라면 언제든 환영이다.</p>
+    <div class="item-meta">Highsnobiety · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://www.highsnobiety.com/static-assets/dato/1795888024-adidas-handball-slip-on-freizeit-0.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://www.highsnobiety.com/p/adidas-bw-army-adv-skate-shoes/" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">adidas' Most Stylish Military Sneaker Is Skate-able Now</h2>
+    <p class="item-summary">아디다스의 뛰어난 밀리터리 스니커즈 BW 아미가 스케이트보딩 버전으로 새롭게 태어났다. 거친 보드 세션도 거뜬히 소화할 수 있도록 탄탄하게 다듬어져 실용성과 멋을 동시에 잡았다. 투박하면서도 세련된 컬러웨이가 은근히 손이 자주 갈 디자인이다.</p>
+    <div class="item-meta">Highsnobiety · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://www.highsnobiety.com/static-assets/dato/1795887751-adidas-bw-army-adv-skate-shoes-0.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://www.highsnobiety.com/p/paisaboys-nike-sb-paul-rodriguez-zoom-air-low/" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">Paisaboys' Mega-Textural Nike Skate Shoes Are Wildly Good</h2>
+    <p class="item-summary">페이사보이즈가 나이키 SB와의 협업을 통해 또 하나의 멋진 스니커즈를 탄생시켰다. 텍스처를 극대화한 웨스턴 감성의 디테일들이 신발 구경하는 재미를 톡톡히 안겨준다. 감각적인 소재 조합 덕분에 스트리트 스타일링에 확실한 포인트를 주기 좋겠다.</p>
+    <div class="item-meta">Highsnobiety · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://www.highsnobiety.com/static-assets/dato/1795887626-paisaboys-nike-sb-paul-rodriguez-zoom-air-low-0.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://www.highsnobiety.com/p/jordan-1-low-mm-neo-pink/" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">Nike Weaves Together Pretty Pink “Bottega” Jordans</h2>
+    <p class="item-summary">나이키 에어 조던 1 로우가 위븐 가죽 어퍼를 입고 색다른 무드를 자아낸다. 마치 스니커즈를 위한 미니 백을 보는 것처럼 섬세하게 짜인 핑크빛 디테일이 시선을 사로잡는다. 기존 조던과는 또 다른 부드러운 매력을 느낄 수 있는 흥미로운 시도다.</p>
+    <div class="item-meta">Highsnobiety · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://www.highsnobiety.com/static-assets/dato/1795887481-jordan-1-low-mm-neo-pink-0.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://www.highsnobiety.com/p/premier-new-balance-numeric-gore-tex-770/" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot</h2>
+    <p class="item-summary">뉴발란스의 누메릭 고어텍스 770은 겨울철 날씨에 맞서기 딱 좋은 터프한 스니커즈다. 방수 기능까지 완벽하게 갖추고 있어 눈비가 오는 날에도 부담 없이 꺼내 신기 든든하다. 차가운 계절에 어울리는 러기드한 매력이 가득 담겨 있다.</p>
+    <div class="item-meta">Highsnobiety · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://www.highsnobiety.com/static-assets/dato/1795887902-premier-new-balance-numeric-gore-tex-770-0.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://www.highsnobiety.com/p/somewhere-asics-gel-stratus-mc-chocolate-city/" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">ASICS Made a Mutant Runner With a Chocolate Center</h2>
+    <p class="item-summary">워싱턴의 부티크 섬웨어와 아시스가 다시 만나 초콜릿을 품은 독특한 런너를 완성했다. 묵직하고 깊이감 있는 브라운 컬러웨이가 보기만 해도 은근한 매력을 풍긴다. 개성 넘치는 뮤턴트 런너의 형태가 스니커즈 컬렉션에 재미를 더해준다.</p>
+    <div class="item-meta">Highsnobiety · Sat, 28 Nov 2026</div>
+  </div>
+  <img class="item-thumb" src="https://www.highsnobiety.com/static-assets/dato/1795780153-1-22.png" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+  </div>
+</div>
+<script>
+function copyDraft() {
+  const el = document.getElementById('draft-content');
+  const range = document.createRange();
+  range.selectNode(el);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  try {
+    document.execCommand('copy');
+    document.getElementById('copy-status').textContent = '복사됨! 티스토리 편집기에 붙여넣기(Ctrl+V) 하세요.';
+  } catch (e) {
+    document.getElementById('copy-status').textContent = '복사 실패 - 수동으로 드래그해서 복사해주세요.';
+  }
+  sel.removeAllRanges();
+}
+</script>
+</body>
+</html>
