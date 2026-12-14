@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silver Information · 2026-12-14 초안</title>
+<style>
+  @font-face { font-family: "Noto Serif KR"; font-weight: 500; src: url("../assets/fonts/NotoSerifKR-Medium.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Noto Serif KR"; font-weight: 700; src: url("../assets/fonts/NotoSerifKR-Bold.woff2") format("woff2"); font-display: swap; }
+  :root { --bg:#0a0a0a; --ink:#f2f2f0; --muted:#8a8a85; --line:#232323; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo",sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+  .topbar a { color:var(--muted); font-size:13px; text-decoration:none; }
+  h1.page-title { font-family:Helvetica, Arial, sans-serif; font-size:24px; margin:0 0 4px; font-weight:700; }
+  .date { color:var(--muted); font-size:12px; margin-bottom:20px; }
+  #copy-btn {
+    display:inline-block; background:var(--ink); color:#0a0a0a; border:none;
+    padding:10px 18px; font-size:14px; cursor:pointer; margin-bottom:28px; font-weight:600;
+  }
+  #copy-btn:active { transform: scale(0.98); }
+  #copy-status { font-size:12px; color:var(--muted); margin-left:10px; }
+
+  .featured { display:block; text-decoration:none; color:inherit; padding-bottom:32px; border-bottom:1px solid var(--line); margin-bottom:8px; }
+  .featured-thumb { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:#161616; margin-bottom:22px; }
+  .featured-tag { font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#b8b8b8; margin-bottom:10px; }
+  .featured-title { font-family:"Noto Serif KR", serif; font-weight:700; font-size:24px; line-height:1.35; margin:0 0 12px; color:var(--ink); }
+  .featured-summary { font-size:14px; color:#b0b0ab; line-height:1.7; margin:0 0 14px; }
+
+  .item { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:24px 0; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
+  #draft-content .item:last-child { border-bottom:none; }
+  .item-text { flex:1; min-width:0; }
+  .item-title { font-family:"Noto Serif KR", serif; font-weight:500; font-size:17px; margin:0 0 8px; color:var(--ink); }
+  .item-summary { font-size:13px; color:#a8a8a3; line-height:1.5; margin:0 0 10px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .item-meta { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .item-thumb { width:96px; height:96px; flex-shrink:0; object-fit:cover; background:#161616; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="../index.html">← 매거진으로</a>
+    <a href="index.html">전체 초안 목록</a>
+  </div>
+  <h1 class="page-title">오늘의 매거진 초안</h1>
+  <div class="date">2026-12-14</div>
+  <button id="copy-btn" onclick="copyDraft()">📋 복사하기 (티스토리에 붙여넣기)</button>
+  <span id="copy-status"></span>
+  <div id="draft-content">
+
+<a class="featured" href="https://hypebeast.kr/2026/12/universal-crosses-2-billion-usd-2026-domestic-box-office-first-studio-the-odyssey-super-mario-bros-movie-obsession" target="_blank" rel="noopener">
+  <img class="featured-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Funiversal-crosses-2-billion-usd-2026-domestic-box-office-first-studio-the-odyssey-super-mario-bros-movie-obsession-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+  <div class="featured-text">
+    <div class="featured-tag">Today's Pick</div>
+    <h2 class="featured-title">유니버설, 2026년 북미 박스오피스 20억 달러 돌파</h2>
+    <p class="featured-summary">유니버설이 북미 박스오피스에서 20억 달러를 돌파하며 올해 최고의 흥행 스튜디오로 자리 잡았어. 오디세이와 슈퍼 마리오 브라더스 같은 쟁쟁한 작품들이 흥행을 이끌어준 덕분이지. 영화관을 찾는 즐거움을 다시금 느끼게 해주는 반가운 소식이야.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/next-generation-nissan-skyline-reveal-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">닛산, 완전히 새로워진 트윈 터보 스카이라인으로 수동변속기의 명맥을 잇다</h2>
+    <p class="item-summary">닛산이 요코하마에서 새로운 트윈 터보 스카이라인을 공개하며 수동변속기의 명맥을 이어간다고 해. 크로스오버가 판치는 요즘 세상에 후륜구동과 6단 수동 조합이라니 정말 설레는 포인트야. 클래식한 헤리티지를 고스란히 담아낸 점도 마음에 쏙 들어.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fnext-generation-nissan-skyline-reveal-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/piaget-altiplano-metiers-dart-zodiac-collection-goat-edition-year-of-the-goat-lunar-chinese-new-year-release-indo" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">피아제, 38피스 한정판 '알티플라노 메티에 다르 조디악' 워치로 붉은 양의 해를 기념하다</h2>
+    <p class="item-summary">피아제가 다가오는 붉은 양의 해를 기념해 선보인 38피스 한정판 알티플라노 워치는 그야말로 예술이야. 운석 인서트와 정교한 에나멜링이 어우러져 시계라기보다 하나의 아름다운 주얼리를 보는 듯한 느낌을 줘. 십이지신을 담아내는 이들의 독창적인 감성은 언제 봐도 멋져.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fpiaget-altiplano-metiers-dart-zodiac-collection-goat-edition-year-of-the-goat-lunar-chinese-new-year-release-indo-0.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/joopiter-offers-rocky-150-million-year-old-stegosaurus-skeleton-auction" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">주피터(JOOPITER), 1억 5,000만 년 전 스테고사우루스 화석 '로키' 경매 출품</h2>
+    <p class="item-summary">주피터가 1억 5천만 년 전의 스테고사우루스 화석 로키를 경매에 출품한다는 소식이야. 공룡 화석을 직접 소유할 수 있다니 스케일이 남다르지. 박물관에서나 볼 법한 거대한 역사가 개인의 컬렉션이 된다는 게 새삼 놀라워.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fjoopiter-offers-rocky-150-million-year-old-stegosaurus-skeleton-auction-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/citizen-marvel-doctor-doom-collaboration-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">시티즌, 익스클루시브 '닥터 둠' 워치로 둠스데이 카운트다운 돌입</h2>
+    <p class="item-summary">시티즌이 닥터 둠의 감성을 담은 익스클루시브 워치로 마블 팬들의 마음을 저격하고 있어. 그린과 그레이 컬러 조합에 빛 구동 기술까지 더해져 빌런의 카리스마가 은은하게 묻어나는 기분이야. 어벤져스: 둠스데이를 기다리는 소소한 재미가 되어줄 것 같아.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fcitizen-x-marvel-doctor-doom-collab-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/feature-saucony-progrid-omni-9-lost-in-the-desert-collaboration-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">버려진 워터파크에서 영감을 얻다, 피처 x 써코니 프로그리드 옴니 9 '로스트 인 더 데저트'</h2>
+    <p class="item-summary">피처와 써코니가 버려진 워터파크에서 영감을 받아 탄생시킨 프로그리드 옴니 9은 컬러웨이가 정말 유니크해. 빛바랜 슬라이드의 색감을 스니커즈에 녹여내다니 상상력이 대단하다는 생각이 들어. 빈티지한 무드를 좋아하는 이들이라면 그냥 지나치기 힘들 걸.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Ffeature-saucony-progrid-omni-9-lost-in-the-desert-collaboration-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/jacques-marie-mage-maxfield-collab-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">자크 마리 마지와 맥스필드, 90년대 후반 LA의 감성을 담은 '카르미나 인 레이븐' 출시</h2>
+    <p class="item-summary">자크 마리 마지와 맥스필드가 90년대 LA의 감성을 담아 단 50프레임 한정으로 카르미나 인 레이븐을 내놓았어. 두툼한 블랙 아세테이트 프레임에 바이올렛 렌즈 조합이라니 시크함이 철철 흘러넘쳐. 그 시절 특유의 절제된 쿨함을 느끼고 싶다면 이 아이템만 한 게 없을 거야.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fjacques-marie-mage-x-maxfield-collab-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/closer-look-custom-fffpostalservice-biker-zip-jacket-for-the-weeknds-grand-theft-auto-vi-performance" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">더 위켄드의 '그랜드 테프트 오토 VI' 공연을 위해 제작된 FFFPOSTALSERVICE 커스텀 바이커 집 재킷</h2>
+    <p class="item-summary">더 위켄드의 화려한 무대를 위해 FFFPOSTALSERVICE가 제작한 커스텀 바이커 집 재킷은 정말 강렬한 인상을 남겼어. 실제 공연 의상일 뿐만 아니라 곧 출시될 게임 속 세계관까지 이어지는 기획이라 더 흥미로워. 패션과 디지털 문화가 맞닿는 지점을 아주 근사하게 보여준 셈이지.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fcloser-look-custom-fffpostalservice-biker-zip-jacket-for-the-weeknds-grand-theft-auto-vi-performance-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/kith-marvel-avengers-doomsday-collab-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">닥터 둠이 장악한 키스의 새로운 '어벤져스: 둠스데이' 컬렉션</h2>
+    <p class="item-summary">키스가 마블과 손잡고 닥터 둠을 메인으로 내세운 대규모 컬렉션을 선보였어. 가죽 재킷부터 빈티지 티셔츠까지 코믹북의 세계관을 스트리트웨어의 문법으로 아주 멋지게 풀어냈더라고. 입는 것만으로도 빌런의 시크한 에너지를 장착할 수 있을 것만 같아.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fkith-marvel-avengers-doomsday-collab-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/nigo-human-made-nagoya-store-capsule-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">휴먼 메이드, 나고야 스토어 오픈 기념 '수탉' 테마 캡슐 컬렉션 출시</h2>
+    <p class="item-summary">나고야에 첫 플래그십 스토어를 여는 휴먼 메이드가 수탉 마스코트를 내세운 익스클루시브 캡슐을 준비했어. 지역의 전통과 브랜드의 유쾌한 감성이 어우러져 구경하는 재미가 쏠쏠할 것 같아. 특히 도나베 세트 같은 세심한 아이템까지 챙긴 건 역시 니고다운 센스야.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fnigo-x-human-made-nagoya-store-collab-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/malbon-potr-swirl-quilting-golf-bag-accessories-collaboration-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">말본 골프와 포터, 스월 퀼팅 골프백 및 액세서리 컬렉션 출시</h2>
+    <p class="item-summary">말본 골프와 포터가 손잡고 선보인 골프백 컬렉션은 기능성과 멋을 모두 잡았어. 버켓 캐릭터의 눈을 모티브로 한 소용돌이 퀼팅 자수 덕분에 필드 위에서 시선을 한 몸에 받을 게 분명해. 오래 쓸수록 손에 익는 가방이라는 포터의 철학이 골프백에도 고스란히 담겼네.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fmalbon-potr-swirl-quilting-golf-bag-accessories-collaboration-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/slam-city-skates-new-balance-numeric-440-white-royal-blue-un440cty-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">슬램 시티 스케이트와 뉴발란스, 40주년 기념 협업 '뉴메릭 440' 출시</h2>
+    <p class="item-summary">런던의 스케이트 문화를 이끌어온 슬램 시티 스케이트가 40주년을 맞아 뉴발란스와 특별한 뉴메릭 440을 완성했어. 지하철 시트 커버에서 영감을 받은 라이닝 같은 디테일에서 도시의 로컬 바이브가 진하게 느껴져. 스케이트보더들의 역사에 조용히 헌사를 보내는 멋진 협업이야.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Mon, 14 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fslam-city-skates-new-balance-numeric-440-white-royal-blue-un440cty-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+  </div>
+</div>
+<script>
+function copyDraft() {
+  const el = document.getElementById('draft-content');
+  const range = document.createRange();
+  range.selectNode(el);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  try {
+    document.execCommand('copy');
+    document.getElementById('copy-status').textContent = '복사됨! 티스토리 편집기에 붙여넣기(Ctrl+V) 하세요.';
+  } catch (e) {
+    document.getElementById('copy-status').textContent = '복사 실패 - 수동으로 드래그해서 복사해주세요.';
+  }
+  sel.removeAllRanges();
+}
+</script>
+</body>
+</html>
