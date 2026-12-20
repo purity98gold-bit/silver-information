@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silver Information · 2026-12-20 초안</title>
+<style>
+  @font-face { font-family: "Noto Serif KR"; font-weight: 500; src: url("../assets/fonts/NotoSerifKR-Medium.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Noto Serif KR"; font-weight: 700; src: url("../assets/fonts/NotoSerifKR-Bold.woff2") format("woff2"); font-display: swap; }
+  :root { --bg:#0a0a0a; --ink:#f2f2f0; --muted:#8a8a85; --line:#232323; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo",sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+  .topbar a { color:var(--muted); font-size:13px; text-decoration:none; }
+  h1.page-title { font-family:Helvetica, Arial, sans-serif; font-size:24px; margin:0 0 4px; font-weight:700; }
+  .date { color:var(--muted); font-size:12px; margin-bottom:20px; }
+  #copy-btn {
+    display:inline-block; background:var(--ink); color:#0a0a0a; border:none;
+    padding:10px 18px; font-size:14px; cursor:pointer; margin-bottom:28px; font-weight:600;
+  }
+  #copy-btn:active { transform: scale(0.98); }
+  #copy-status { font-size:12px; color:var(--muted); margin-left:10px; }
+
+  .featured { display:block; text-decoration:none; color:inherit; padding-bottom:32px; border-bottom:1px solid var(--line); margin-bottom:8px; }
+  .featured-thumb { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:#161616; margin-bottom:22px; }
+  .featured-tag { font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#b8b8b8; margin-bottom:10px; }
+  .featured-title { font-family:"Noto Serif KR", serif; font-weight:700; font-size:24px; line-height:1.35; margin:0 0 12px; color:var(--ink); }
+  .featured-summary { font-size:14px; color:#b0b0ab; line-height:1.7; margin:0 0 14px; }
+
+  .item { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:24px 0; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
+  #draft-content .item:last-child { border-bottom:none; }
+  .item-text { flex:1; min-width:0; }
+  .item-title { font-family:"Noto Serif KR", serif; font-weight:500; font-size:17px; margin:0 0 8px; color:var(--ink); }
+  .item-summary { font-size:13px; color:#a8a8a3; line-height:1.5; margin:0 0 10px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .item-meta { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .item-thumb { width:96px; height:96px; flex-shrink:0; object-fit:cover; background:#161616; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="../index.html">← 매거진으로</a>
+    <a href="index.html">전체 초안 목록</a>
+  </div>
+  <h1 class="page-title">오늘의 매거진 초안</h1>
+  <div class="date">2026-12-20</div>
+  <button id="copy-btn" onclick="copyDraft()">📋 복사하기 (티스토리에 붙여넣기)</button>
+  <span id="copy-status"></span>
+  <div id="draft-content">
+
+<a class="featured" href="https://hypebeast.kr/2026/12/new-arrivals-from-hbx-human-made-12" target="_blank" rel="noopener">
+  <img class="featured-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fpolar-bear-fleece-jacket-beige-product-1-0d3d14a8_1797697862.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+  <div class="featured-text">
+    <div class="featured-tag">Today's Pick</div>
+    <h2 class="featured-title">HBX 신규 입고: 휴먼 메이드(Human Made)</h2>
+    <p class="featured-summary">휴먼 메이드가 새롭게 선보이는 아이템들을 보니 역시 빈티지와 스트리트의 조합은 언제나 옳다는 생각이 듭니다. 아메리칸 캐주얼을 바탕으로 하면서도 세심한 디테일이 살아 있어서 누구나 탐낼 만한 컬렉션이네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">자크 마리 마지, 스탠리 큐브릭의 '시계태엽 오렌지'를 아이웨어로 구현하다</h2>
+    <p class="item-summary">자크 마리 마지가 영화 시계태엽 오렌지를 모티브로 두 가지 한정판 아이웨어 프레임을 내놓았습니다. 영화 속 이불 패턴 같은 숨은 디테일을 찾아보는 재미도 있고, 대담한 실루엣이 정말 매력적이네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fjmm-clockwork-orange-home.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/masashi-kishimoto-naruto-shadow-rising-weekly-shonen-jump-2027-manga-trailer" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">키시모토 마사시, 2027년 '주간 소년 점프'로 '나루토' 연재 재개</h2>
+    <p class="item-summary">키시모토 마사시의 나루토가 2027년에 주간 소년 점프 지면으로 돌아온다는 소식입니다. 보루토 이전의 호카게가 되기 전 시절을 다룬다고 하니 오랜 팬으로서 벌써부터 가슴이 설레네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fnaruto-shadow-rising-team-7.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/arcteryx-snow-hub-niseko-japan-rebird-customization-pop-up" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">일본 니세코에 문을 연 아크테릭스 스노우 허브 내부</h2>
+    <p class="item-summary">일본 니세코에 문을 연 아크테릭스 스노우 허브는 기어 숍과 리버드 카운터가 어우러져 특별한 경험을 선사합니다. 현장에서 바로 아우터에 멋진 그래픽을 새겨넣을 수 있다는 점이 정말 탐나네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Farcteryx-snow-hub-niseko-00.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/focus-features-blumhouse-play-house-horror-official-trailer-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">'플레이 하우스' 공식 트레일러, 방영되지 않은 어린이 TV 프로그램의 어두운 이면을 예고하다</h2>
+    <p class="item-summary">인디 공포 영화 플레이 하우스의 예고편을 보니 오래된 VHS 테이프가 주는 특유의 스산한 분위기가 인상적입니다. 미방영 어린이 TV 프로그램이라는 설정부터 은근히 호기심을 자극하네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Ffocus-features-blumhouse-play-house-horror-official-trailer-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/kagurabachi-first-anime-trailer-genichi-sojo-junichi-suwabe-april-2027" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">'카구라바치', 첫 정식 트레일러 및 소조 겐이치 성우 공개</h2>
+    <p class="item-summary">만화 카구라바치의 애니메이션 첫 정식 트레일러와 키 비주얼이 드디어 공개되었습니다. 스와베 준이치가 목소리를 맡은 소조 겐이치 캐릭터의 활약이 내년 봄을 기다려지게 만듭니다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fkagurabachi-chihiro-sojo-first-trailer.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/masses-grizzly-jacket-vanson-leathers-new-year-2027-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">매시스(MASSES), 희귀한 1930년대 그리즐리 재킷에서 영감을 받은 신년 컬렉션 출시</h2>
+    <p class="item-summary">매시스가 1930년대 빈티지 그리즐리 재킷을 연구해서 만든 신년 컬렉션을 준비했다고 합니다. 거칠면서도 정교한 시어링 패널과 체크 울 라이닝의 조합이 아주 묵직한 멋을 줍니다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fmasses-grizzly-jacket-2027.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/jujutsu-kaisen-season-4-culling-game-part-2-october-2027-trailer" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">'주술회전' 시즌 4, 2027년 10월 첫 트레일러와 함께 방영 시기 확정</h2>
+    <p class="item-summary">주술회전 시즌 4가 2027년 10월 방영을 확정 짓고 사멸회유 후반부의 트레일러를 공개했습니다. 치열한 결계 전투 속에서 고죠 사토루가 어떻게 풀려날지 벌써부터 긴장감이 넘칩니다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fjujutsu-kaisen-culling-game-season-4.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/stabilo-swarovski-zirconia-embellished-boss-jewel-highlighter-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">일상적인 형광펜에 스와로브스키 지르코니아 장식으로 눈부신 변화를 준 스타빌로(STABILO)</h2>
+    <p class="item-summary">스타빌로가 스와로브스키 지르코니아를 장식한 한정판 보스 쥬얼 형광펜을 선보였습니다. 흔한 문구류에 럭셔리한 메탈 케이스와 보석 같은 반짝임을 더하니 책상 위가 확 살아나는 기분입니다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fstabilo-swarovski-zirconia-embellished-boss-jewel-highlighter-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/kendrick-lamar-dave-free-exit-south-park-creators-film-pglang" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">켄드릭 라마와 데이브 프리, '사우스 파크' 제작진의 영화 프로젝트 하차</h2>
+    <p class="item-summary">켄드릭 라마와 데이브 프리가 사우스 파크 제작진과 함께하던 영화 프로젝트에서 아쉽게 하차했습니다. 창작 과정의 근본적인 차이 때문에 각자의 길을 걷기로 했다니 다음 행보를 지켜봐야겠네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fkendrick-lamar-pglang-london-00.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/ftp-otw-by-vans-crosspath-xc-silver-black-vn000v47y43-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">FTP, 반스의 시그니처 사이드스트라이프를 탈부착형으로 선보이다</h2>
+    <p class="item-summary">FTP와 반스가 손잡고 선보인 크로스패스 XC는 탈부착할 수 있는 사이드스트라이프가 포인트입니다. 스트라이프를 떼어내도 코듀라 소재와 비브람 아웃솔 덕분에 확실한 존재감을 뽐내네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fftp-otw-vans-crosspath-xc-00.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/nike-air-force-1-low-black-hyper-pink-ja3791-010-official-images" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">나이키 에어 포스 1 로우 '블랙/하이퍼 핑크', 바이스 시티의 밤거리를 질주하다</h2>
+    <p class="item-summary">나이키 에어 포스 1 로우 신작은 블랙 가죽 베이스에 하이퍼 핑크 컬러로 심야의 감성을 더했습니다. 멀리서 보면 깔끔하지만 가까이서 보면 핑크 스티치 같은 섬세한 포인트가 은근한 매력을 풍깁니다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 19 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2FNike-Air-Force-1-Low-Black-Hyper-Pink-JA3791-010-Official-Images.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+  </div>
+</div>
+<script>
+function copyDraft() {
+  const el = document.getElementById('draft-content');
+  const range = document.createRange();
+  range.selectNode(el);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  try {
+    document.execCommand('copy');
+    document.getElementById('copy-status').textContent = '복사됨! 티스토리 편집기에 붙여넣기(Ctrl+V) 하세요.';
+  } catch (e) {
+    document.getElementById('copy-status').textContent = '복사 실패 - 수동으로 드래그해서 복사해주세요.';
+  }
+  sel.removeAllRanges();
+}
+</script>
+</body>
+</html>
