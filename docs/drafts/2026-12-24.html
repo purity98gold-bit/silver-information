@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silver Information · 2026-12-24 초안</title>
+<style>
+  @font-face { font-family: "Noto Serif KR"; font-weight: 500; src: url("../assets/fonts/NotoSerifKR-Medium.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Noto Serif KR"; font-weight: 700; src: url("../assets/fonts/NotoSerifKR-Bold.woff2") format("woff2"); font-display: swap; }
+  :root { --bg:#0a0a0a; --ink:#f2f2f0; --muted:#8a8a85; --line:#232323; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo",sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+  .topbar a { color:var(--muted); font-size:13px; text-decoration:none; }
+  h1.page-title { font-family:Helvetica, Arial, sans-serif; font-size:24px; margin:0 0 4px; font-weight:700; }
+  .date { color:var(--muted); font-size:12px; margin-bottom:20px; }
+  #copy-btn {
+    display:inline-block; background:var(--ink); color:#0a0a0a; border:none;
+    padding:10px 18px; font-size:14px; cursor:pointer; margin-bottom:28px; font-weight:600;
+  }
+  #copy-btn:active { transform: scale(0.98); }
+  #copy-status { font-size:12px; color:var(--muted); margin-left:10px; }
+
+  .featured { display:block; text-decoration:none; color:inherit; padding-bottom:32px; border-bottom:1px solid var(--line); margin-bottom:8px; }
+  .featured-thumb { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:#161616; margin-bottom:22px; }
+  .featured-tag { font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#b8b8b8; margin-bottom:10px; }
+  .featured-title { font-family:"Noto Serif KR", serif; font-weight:700; font-size:24px; line-height:1.35; margin:0 0 12px; color:var(--ink); }
+  .featured-summary { font-size:14px; color:#b0b0ab; line-height:1.7; margin:0 0 14px; }
+
+  .item { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:24px 0; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
+  #draft-content .item:last-child { border-bottom:none; }
+  .item-text { flex:1; min-width:0; }
+  .item-title { font-family:"Noto Serif KR", serif; font-weight:500; font-size:17px; margin:0 0 8px; color:var(--ink); }
+  .item-summary { font-size:13px; color:#a8a8a3; line-height:1.5; margin:0 0 10px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .item-meta { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .item-thumb { width:96px; height:96px; flex-shrink:0; object-fit:cover; background:#161616; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="../index.html">← 매거진으로</a>
+    <a href="index.html">전체 초안 목록</a>
+  </div>
+  <h1 class="page-title">오늘의 매거진 초안</h1>
+  <div class="date">2026-12-24</div>
+  <button id="copy-btn" onclick="copyDraft()">📋 복사하기 (티스토리에 붙여넣기)</button>
+  <span id="copy-status"></span>
+  <div id="draft-content">
+
+<a class="featured" href="https://hypebeast.kr/2026/12/jordan-luka-6-rojo-ir1111-600-release-date" target="_blank" rel="noopener">
+  <img class="featured-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fjordan-luka-6-rojo-ir1111-600-launch-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+  <div class="featured-text">
+    <div class="featured-tag">Today's Pick</div>
+    <h2 class="featured-title">루카 돈치치, 불필요한 요소를 덜어내고 기본에 충실해진 '조던 루카 6' 공개</h2>
+    <p class="featured-summary">루카 돈치치의 여섯 번째 시그니처 농구화는 군더더기를 싹 빼고 기본에 충실한 모습으로 찾아왔어. 두 딸을 상징하는 하트 디테일이나 줌 에어를 앞발에 집중시킨 변화가 아주 흥미로워.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/tom-holland-spider-man-avengers-secret-wars-return-report" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">톰 홀랜드, '어벤져스: 시크릿 워즈'에서 스파이더맨으로 복귀 전망</h2>
+    <p class="item-summary">톰 홀랜드가 다시 한번 스파이더맨 마스크를 쓸 것으로 보여. 멀티버스 사가의 마지막을 장식할 작품에서 그가 어떤 활약을 보여줄지 벌써부터 기대가 돼.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Ftom-holland-spider-man-avengers-secret-wars-report-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/new-arrivals-from-hbx-rick-owens-7" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">HBX 신상품: 릭 오웬스</h2>
+    <p class="item-summary">릭 오웬스의 다크하고 고딕적인 무드는 언제 봐도 매력적이야. 우아하면서도 편안함을 놓치지 않는 그만의 독보적인 럭셔리 감성은 여전히 대체 불가능하지.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fshort-level-ls-t-1-black-product-1-25ed0733_1798038421.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/best-drops-december-week-4-palace-oakley-kith-sacai" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">이번 주 놓치지 말아야 할 8가지 신제품</h2>
+    <p class="item-summary">이번 주 신제품 라인업은 정말 다채로워서 눈을 뗄 수가 없어. 팔라스부터 삭라이, 캄캄한 겨울을 채워줄 여러 브랜드들의 협업까지 지갑이 가만히 있질 못하겠네.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fbest-drops-december-week-4-palace-oakley-kith-sacai-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/nike-air-max-goadome-low-cosmic-bonsai-iv4517-300-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">나이키, 에어 맥스 고아돔 로우에 그린 크로커다일 텍스처를 더하다</h2>
+    <p class="item-summary">나이키가 에어 맥스 고아돔 로우에 묵직한 그린 악어 가죽을 얹었어. 빛에 따라 은은하게 드러나는 비늘 패턴과 부츠 특유의 러그 솔 조합이 은근히 손이 가는 포인트야.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-max-goadome-low-cosmic-bonsai-iv4517-300-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/toho-godzilla-minus-one-sheet-mask-japan-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">토호, 고질라의 포효를 벚꽃 향 시트 마스크로 구현</h2>
+    <p class="item-summary">고질라의 강렬한 포효와 노란 눈동자를 그대로 담아낸 시트 마스크라니 발상이 참 신선해. 벚꽃 향과 히알루론산까지 더해져서 은근히 피부 케어용으로 챙겨보고 싶어지네.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Ftoho-godzilla-minus-one-sheet-mask-japan-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/vivienne-westwood-laduree-orb-cookie-tin-japan-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">비비안 웨스트우드, 라뒤레와 함께 밸런타인데이 기념 오알비 쿠키 출시</h2>
+    <p class="item-summary">비비안 웨스트우드와 라뒤레가 손을 잡고 밸런타인데이 쿠키 틴 케이스를 선보였어. 시그니처 오알비 로고가 박힌 붉은색 케이스 속 달콤한 사블레라니 선물용으로 딱이야.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fvivienne-westwood-laduree-orb-cookie-tin-japan-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/nike-air-max-95-golf-neon-hv4696-005-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">나이키, 골프 코스로 향한 에어 맥스 95 '네온' 선보여</h2>
+    <p class="item-summary">나이키가 에어 맥스 95 네온을 골프 코스로 데려왔어. 방수 가죽과 스파이크리스 트레드를 더해 필드 위에서도 그 독보적인 네온 옐로우 감성을 그대로 뽐낼 수 있겠어.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-max-95-golf-neon-hv4696-005-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/sekiro-no-defeat-tv-anime-trailer-january-2027-release-date" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">‘세키로: 노 디피트(Sekiro: No Defeat)’ 1월 6일 TV 방영 확정, 새로운 예고편 공개</h2>
+    <p class="item-summary">극장판으로 먼저 찾아왔던 세키로의 이야기가 이제 TV 시리즈로 확장돼서 방영을 앞두고 있어. 새로운 에피소드와 오프닝 곡까지 더해져서 다시 한번 아시나로 떠날 타이밍이야.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fsekiro-no-defeat-tv-anime-january-2027-trailer-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/hiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-los-angeles-olympics" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">오치아이 히로미치, 2028 올림픽 '팀 재팬' 패션 디렉터로 임명</h2>
+    <p class="item-summary">일본 올림픽 위원회가 오치아이 히로미치를 팀 재팬의 첫 패션 디렉터로 선임했어. 하이패션의 감각이 더해진 선수단 공식 의상이 어떤 모습일지 벌써부터 궁금해져.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fhiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-olympics-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/hwa-x-automobili-amos-evo-carpretzel-collaboration-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">HWA와 오토모빌리 아모스, 반전 매력이 돋보이는 협업 캡슐 컬렉션 출시</h2>
+    <p class="item-summary">HWA와 오토모빌리 아모스가 선보인 캡슐 컬렉션은 자동차와 패션의 조화가 아주 위트 있어. 말라카이트 그린 컬러와 프레첼 모티프의 조합이 은근히 소장 욕구를 자극하네.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fhwa-x-automobili-amos-evo-carpretzel-collab-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/fondazione-prada-2027-milan-exhibition-cindy-sherman-wes-anderson" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">프라다 파운데이션, 신디 셔먼과 웨스 앤더슨으로 2027 밀라노 전시 캘린더를 채우다</h2>
+    <p class="item-summary">프라다 파운데이션이 2027년 밀라노를 신디 셔먼과 웨스 앤더슨의 예술 세계로 물들일 예정이야. 두 거장의 독창적인 시선을 한자리에서 만날 수 있다니 벌써부터 일정을 체크해 두게 돼.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Wed, 23 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Ffondazione-prada-2027-milan-calendar-exhibition-cindy-sherman-wes-anderson-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+  </div>
+</div>
+<script>
+function copyDraft() {
+  const el = document.getElementById('draft-content');
+  const range = document.createRange();
+  range.selectNode(el);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  try {
+    document.execCommand('copy');
+    document.getElementById('copy-status').textContent = '복사됨! 티스토리 편집기에 붙여넣기(Ctrl+V) 하세요.';
+  } catch (e) {
+    document.getElementById('copy-status').textContent = '복사 실패 - 수동으로 드래그해서 복사해주세요.';
+  }
+  sel.removeAllRanges();
+}
+</script>
+</body>
+</html>
