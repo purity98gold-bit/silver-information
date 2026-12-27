@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silver Information · 2026-12-27 초안</title>
+<style>
+  @font-face { font-family: "Noto Serif KR"; font-weight: 500; src: url("../assets/fonts/NotoSerifKR-Medium.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Noto Serif KR"; font-weight: 700; src: url("../assets/fonts/NotoSerifKR-Bold.woff2") format("woff2"); font-display: swap; }
+  :root { --bg:#0a0a0a; --ink:#f2f2f0; --muted:#8a8a85; --line:#232323; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo",sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+  .topbar a { color:var(--muted); font-size:13px; text-decoration:none; }
+  h1.page-title { font-family:Helvetica, Arial, sans-serif; font-size:24px; margin:0 0 4px; font-weight:700; }
+  .date { color:var(--muted); font-size:12px; margin-bottom:20px; }
+  #copy-btn {
+    display:inline-block; background:var(--ink); color:#0a0a0a; border:none;
+    padding:10px 18px; font-size:14px; cursor:pointer; margin-bottom:28px; font-weight:600;
+  }
+  #copy-btn:active { transform: scale(0.98); }
+  #copy-status { font-size:12px; color:var(--muted); margin-left:10px; }
+
+  .featured { display:block; text-decoration:none; color:inherit; padding-bottom:32px; border-bottom:1px solid var(--line); margin-bottom:8px; }
+  .featured-thumb { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:#161616; margin-bottom:22px; }
+  .featured-tag { font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#b8b8b8; margin-bottom:10px; }
+  .featured-title { font-family:"Noto Serif KR", serif; font-weight:700; font-size:24px; line-height:1.35; margin:0 0 12px; color:var(--ink); }
+  .featured-summary { font-size:14px; color:#b0b0ab; line-height:1.7; margin:0 0 14px; }
+
+  .item { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:24px 0; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
+  #draft-content .item:last-child { border-bottom:none; }
+  .item-text { flex:1; min-width:0; }
+  .item-title { font-family:"Noto Serif KR", serif; font-weight:500; font-size:17px; margin:0 0 8px; color:var(--ink); }
+  .item-summary { font-size:13px; color:#a8a8a3; line-height:1.5; margin:0 0 10px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .item-meta { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; }
+  .item-thumb { width:96px; height:96px; flex-shrink:0; object-fit:cover; background:#161616; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="../index.html">← 매거진으로</a>
+    <a href="index.html">전체 초안 목록</a>
+  </div>
+  <h1 class="page-title">오늘의 매거진 초안</h1>
+  <div class="date">2026-12-27</div>
+  <button id="copy-btn" onclick="copyDraft()">📋 복사하기 (티스토리에 붙여넣기)</button>
+  <span id="copy-status"></span>
+  <div id="draft-content">
+
+<a class="featured" href="https://hypebeast.kr/2026/12/new-arrivals-from-hbx-human-made-13" target="_blank" rel="noopener">
+  <img class="featured-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fgraphic-t-shirt-black-85-product-1-d0e9e8d6_1798297141.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+  <div class="featured-text">
+    <div class="featured-tag">Today's Pick</div>
+    <h2 class="featured-title">HBX 신규 입고: 휴먼 메이드</h2>
+    <p class="featured-summary">니고가 이끄는 휴먼 메이드가 HBX에 새롭게 입고되었다는 소식입니다. 빈티지와 스트리트 무드가 오롯이 담긴 이번 라인업은 언제 봐도 참 매력적인 것 같아요. 아메리칸 캐주얼을 좋아하는 분들이라면 지나치기 힘든 아이템들이 가득합니다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/japan-best-selling-sneakers-2026-atmos-mita-billys-air-max-95" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">2026년 일본 스니커즈 편집숍 5곳, 실제로 무엇이 팔렸나</h2>
+    <p class="item-summary">올해 일본 스니커즈 편집숍들의 판매 데이터는 정말 흥미로운 지점을 보여줍니다. 날렵한 실루엣의 스탠 스미스부터 키높이 플랫폼이 더해진 조던 1까지 취향의 양극화가 뚜렷하네요. 각자의 라이프스타일에 따라 선택지가 넓어지는 요즘입니다.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fjapan-sneaker-shop-bestsellers-2026-00.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/ssstein-international-gallery-beams-50th-anniversary-calf-leather-flight-jacket-release-date" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">슈타인, 빔즈 50주년 기념 히든 지퍼 탑재 빈티지 플라이트 재킷 공개</h2>
+    <p class="item-summary">빔즈의 50주년을 기념해 슈타인이 선보인 플라이트 재킷은 디테일이 참 근사합니다. 모든 지퍼를 감춰버린 미니멀한 디자인에 풀업 가공된 카프스킨이라니, 시간이 흐를수록 멋지게 에이징될 모습이 벌써 기대되네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fssstein-international-gallery-beams-flight-jacket-50-00.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/lebron-bronny-james-first-nba-father-son-matchup-lakers-76ers-christmas" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">“브로니가 1승”: 르브론 제임스, NBA 사상 첫 부자 맞대결에서 아들에게 판정승 안겨</h2>
+    <p class="item-summary">NBA 무대에서 펼쳐진 르브론과 브로니 부자의 맞대결은 스포츠 역사에 남을 명장면입니다. 아들의 수비에 막힌 아버지가 미소 짓는 모습이 왠지 모르게 훈훈한 여운을 남기네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fbronny-james-lakers-first-matchup-00.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/studio-ghibli-spirited-away-boh-spinning-wheel-tape-dispenser-donguri-republic" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">스튜디오 지브리, '센과 치히로의 행방불명' 속 물레를 테이프 디스펜서로 출시</h2>
+    <p class="item-summary">지브리 애니메이션 속 소품이 일상용품으로 탄생하는 건 언제나 반가운 일입니다. 센과 치히로에 나왔던 물레 모양의 테이프 디스펜서는 책상 위에 두는 것만으로도 소소한 즐거움을 주겠어요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fspirited-away-boh-tape-dispenser-benelic-00.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/our-pick-10-best-pokemon-30th-anniversary-2026-collaborations-round-up" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">포켓몬 30주년을 맞이한 2026년 최고의 컬래버레이션 10선</h2>
+    <p class="item-summary">포켓몬 탄생 30주년을 맞이해 수많은 브랜드와 스타들이 뭉친 2026년은 그야말로 축제의 해였습니다. 패션부터 서브컬처까지 영역을 가리지 않는 협업의 스케일이 정말 압도적이네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Four-pick-10-best-pokemon-30th-anniversary-2026-collaborations-round-up-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/barbour-x-edwin-denim-jeans-collab-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">바버와 에드윈, 30년의 빈티지 데님을 재조명하다</h2>
+    <p class="item-summary">바버와 에드윈이 손잡고 선보인 데님은 과한 가공을 덜어내어 더욱 마음에 듭니다. 전통적인 셔틀 직기로 짜여진 셀비지 원단이라 왁스 재킷과 함께 입을수록 자연스럽게 길드는 맛이 있을 것 같아요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fbarbour-x-edwin-denim-jeans-collab-release-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">나이키, 에어 폼포짓 원 핑크 "리얼트리 카모" 발매</h2>
+    <p class="item-summary">나이키 에어 폼포짓 원에 과감한 리얼트리 핑크 카모 패턴이 더해졌습니다. 묵직한 실루엣에 묘한 핑크빛 무드가 어우러져 거리에서 확실한 존재감을 뽐낼 것 같네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-foamposite-one-pink-realtree-camo-jf4136-600-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/harry-nuriev-crosby-studios-silence-please-whisper-speaker-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">해리 누리에프, 사일런스 플리즈의 '위스퍼' 스피커에 자유로운 스크리블을 입히다</h2>
+    <p class="item-summary">해리 누리에프와 사일런스 플리즈가 협업한 스피커는 그야말로 움직이는 조각상 같습니다. 반투명 캐비닛 위에 더해진 독창적인 낙서와 디자인은 오디오를 넘어 완벽한 인테리어 오브제가 되어주네요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fharry-nuriev-crosby-studios-silence-please-whisper-speaker-info-000.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://hypebeast.kr/2026/12/bottega-veneta-snuggle-ankle-boots-light-cocoa-obsidian-blue-a00j5rv7je11687-a00j5rv7je12481-release-info" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">Bottega Veneta 'Snuggle Ankle Boot', 폴드오버 Intrecciato 칼라 디테일 돋보여</h2>
+    <p class="item-summary">보테가 베네타의 스너글 앙클 부트는 깃털 패딩과 인트레치아토 칼라의 조합이 아주 포근해 보입니다. 로고를 내세우지 않아도 브랜드의 감성이 자연스럽게 묻어나는 겨울철 필수 아이템이에요.</p>
+    <div class="item-meta">Hypebeast.KR | 하입비스트 · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2FBottega-Veneta-Snuggle-Ankle-Boots-light-cocoa-obsidian-blue-A00J5RV7JE11687-A00J5RV7JE12481-Release-Info.jpg?w=800&amp;amp;cbr=1&amp;amp;q=90&amp;amp;fit=max" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://www.highsnobiety.com/p/new-balance-991v1-petrified-oak/" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">New Balance's Soft Brown Dad Shoe Is the Latest Flimby Masterpiece</h2>
+    <p class="item-summary">뉴발란스 UK 라인에서 선보인 페트리파이드 오크 컬러의 991v1은 보기만 해도 마음이 차분해지는 스니커즈입니다. 부드러운 스웨이드 소재가 주는 클래식한 무드가 역시 뉴발란스답다는 생각이 절로 듭니다.</p>
+    <div class="item-meta">Highsnobiety · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://www.highsnobiety.com/static-assets/dato/1798305956-new-balance-991v1-petrified-oak-0.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+
+<a class="item" href="https://www.highsnobiety.com/p/adidas-samba-wedge/" target="_blank" rel="noopener">
+  <div class="item-text">
+    <h2 class="item-title">The Isabel Marant-ification of the adidas Samba</h2>
+    <p class="item-summary">아디다스 삼바가 이자벨 마랑의 무드를 만나 하이탑 웨지 슈즈로 새롭게 태어났습니다. 클래식한 축구화 실루엣에 과감한 변형을 준 이런 시도는 언제나 신선한 자극을 안겨주네요.</p>
+    <div class="item-meta">Highsnobiety · Sat, 26 Dec 2026</div>
+  </div>
+  <img class="item-thumb" src="https://www.highsnobiety.com/static-assets/dato/1798306114-adidas-samba-wedge-0.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+</a>
+
+  </div>
+</div>
+<script>
+function copyDraft() {
+  const el = document.getElementById('draft-content');
+  const range = document.createRange();
+  range.selectNode(el);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  try {
+    document.execCommand('copy');
+    document.getElementById('copy-status').textContent = '복사됨! 티스토리 편집기에 붙여넣기(Ctrl+V) 하세요.';
+  } catch (e) {
+    document.getElementById('copy-status').textContent = '복사 실패 - 수동으로 드래그해서 복사해주세요.';
+  }
+  sel.removeAllRanges();
+}
+</script>
+</body>
+</html>
